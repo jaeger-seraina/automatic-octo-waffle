@@ -15,4 +15,8 @@
     padding: 1rem 2rem;
     font-size: 3rem;
   }
+
+  .image-gallery {
+    display: flex;
+  }
 }
